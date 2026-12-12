@@ -1,0 +1,16 @@
+# Never commit certificates, keys, keystores or app packages
+*.pem
+*.key
+*.crt
+*.p12
+*.pfx
+*.bks
+*.apk
+*.xapk
+vidaa_client.*
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
