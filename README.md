@@ -1,3 +1,5 @@
+**Language / Nyelv: English · [Magyar](README.hu.md)**
+
 # Hisense VIDAA TV → Home Assistant (modern firmware, local control)
 
 A practical, no-cloud guide to controlling a **modern Hisense / VIDAA OS Smart TV**
